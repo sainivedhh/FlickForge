@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>FlickForge Player</title>
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        background: #020617;
+        color: #f8fafc;
+        font-family: system-ui, -apple-system, sans-serif;
+        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+      .stage {
+        position: relative;
+        width: 100%;
+        max-width: 420px;
+        aspect-ratio: 390 / 844;
+        max-height: 92dvh;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+        background: #0f172a;
+      }
+      canvas {
+        width: 100%;
+        height: 100%;
+        display: block;
+        touch-action: none;
+      }
+      .bar {
+        margin-top: 10px;
+        font-size: 13px;
+        color: #94a3b8;
+        display: flex;
+        gap: 16px;
+      }
+      .bar a { color: #38bdf8; text-decoration: none; }
+      #status {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        right: 12px;
+        padding: 8px 12px;
+        background: rgba(15, 23, 42, 0.85);
+        border-radius: 8px;
+        font-size: 13px;
+        display: none;
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/main-Cl0s7ZDF.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/Engine-BoWrc8uU.js">
+  </head>
+  <body>
+    <div class="stage">
+      <canvas id="player-canvas"></canvas>
+      <div id="status"></div>
+    </div>
+    <div class="bar">
+      <span id="title-label">FlickForge</span>
+      <a href="/editor.html">Open Editor</a>
+    </div>
+  </body>
+</html>
